@@ -1,0 +1,16 @@
+# Virtual environment (hazaron library files, GitHub pe nahi chahiye)
+venv/
+.venv/
+
+# Python ki temporary files
+__pycache__/
+*.pyc
+
+# Database file (local data hai)
+notes.db
+
+# Secret settings (passwords, API keys kabhi GitHub pe nahi jaane chahiye)
+.env
+
+# VS Code ki personal settings
+.vscode/
